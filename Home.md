@@ -10,4 +10,4 @@ This project was borne out of the need for an end-to-end trustless wallet experi
 
 ## Contributing
 
-Feedback & suggestions are most welcome! Please open an issue or post a discussion.
+Feedback & suggestions are welcome! Please open an issue or post a discussion.
