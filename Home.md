@@ -5,9 +5,8 @@ This project was borne out of the need for an end-to-end trustless wallet experi
 ## Development Priorities
 
 - Easy to verify
-  - Minimal codebase with as few imports as possible. Ideally this can be run as no_std.
+  - Minimal codebase with as few imports as possible.
 - Provable correctness
-  - Thoroughly tested, all logic should be linked to its source of truth (bip-39)
 
 ## Contributing
 
