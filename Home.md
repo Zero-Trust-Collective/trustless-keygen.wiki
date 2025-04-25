@@ -9,6 +9,6 @@ This project was borne out of the need for an end-to-end trustless wallet experi
 - Provable correctness
   - Thoroughly tested, all logic should be linked to its source of truth (bip-39)
 
-## contributing
+## Contributing
 
-This project is in the early stages and we appreciate any feedback. Please open an issue or post a discussion with anything you would like to share or suggest.
+This project is in its conception, we are very open to suggestions. Please open an issue or post a discussion with anything you would like to share or suggest.
