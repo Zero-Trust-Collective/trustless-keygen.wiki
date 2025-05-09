@@ -1,6 +1,6 @@
 # Welcome to the Trustless Wallet Wiki!
 
-This project was borne out of the need for an end-to-end trustless wallet experience. While hardware wallets claim to have secure key generation, there exists a myriad of steps between the hdl development & the physical device ending up in your hands. If even one of these steps can be compromised, the privacy of your keys is at risk before the hardware even touches your hands... The solution? Generate keys using real-world entropy & sign transactions in a multi-device, air-gapped setup. Nothing is ever written to disk, and transactions are signed & verified in two distinct fully air-gapped setups.
+This project was borne out of the need for an end-to-end trustless wallet experience. While hardware wallets claim to have secure key generation & signing capabilities, there exists a myriad of steps from the hdl development to the physical device ending up in your hands. If even one of these steps can be compromised, your keys are at risk before the hardware even touches your hands... The solution? Generate keys using real-world entropy & sign transactions in a multi-device, air-gapped setup. Nothing is ever written to disk, and transactions are signed & verified in two distinct fully air-gapped setups.
 
 ## Key Generation
 
